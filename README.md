@@ -1,104 +1,140 @@
-# Ex.No.9 Exploration of Prompting Techniques for Video Generation
+# Ex.No.9 – Exploration of Prompting Techniques for AI Video Generation
 
-# Date: 02-12-2026
-# Reg. No.: 212225040075
-# Aim:
-To demonstrate the ability of text-to-Video generation tools to reproduce an existing Video by crafting precise prompts. The goal is to identify key elements within the Video and use these details to generate an Video as close as possible to the original.
-## Procedure:
-1.	Analyze the Generated Video:
-○	Examine the Video carefully, noting key elements such as:
-■	Objects/Subjects (e.g., people, animals, objects)
-■	Colors (e.g., dominant hues, contrasts)
-■	Textures (e.g., smooth, rough, glossy)
-■	Lighting (e.g., bright, dim, shadows)
-■	Background (e.g., outdoor, indoor, simple, detailed)
-■	Composition (e.g., focal points, perspective)
-■	Style (e.g., realistic, artistic, cartoonish)
-2.	Create the Basic Prompt:
-○	Write an initial, simple description of the Video. For example, if the Video shows a landscape, the prompt could be "A serene landscape with mountains and a river."
-3.	Refine the Prompt with More Detail:
-○	Add specific details such as colors, mood, and time of day. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, and a few trees along the shore."
-4.	Identify Style and Artistic Influences:
-○	If the Video has a particular style (e.g., impressionist painting, realistic photography, minimalistic), include that in the prompt. For example: "A serene landscape in the style of a watercolor painting with soft, blended colors."
-5.	Adjust and Fine-tune:
-○	Refine the prompt further by adding specific instructions about elements like textures, weather conditions, or any other distinctive features in the Video. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, a few trees along the shore, and soft, pastel tones in the clouds."
-6.	Generate the Video:
-○	Use the crafted prompt to generate the Video in a text-to-Video model (e.g., DALL·E, Stable Diffusion, MidJourney).
-7.	Compare the Generated Video with the Original:
-○	Assess how closely the generated Video matches the original in terms of colors, composition, subject, and style. Note the differences and refine the prompt if necessary.
-Tools/LLMs for Video Generation:
-●	DALL·E (by OpenAI): A text-to-Video generation tool capable of creating detailed Videos from textual prompts.
-○	Website: DALL·E
-●	Stable Diffusion: An open-source model for generating Videos from text prompts, known for its flexibility and customizable outputs.
-○	Website: Stable Diffusion
-●	MidJourney: A popular AI tool for generating visually striking and creative Videos based on text descriptions.
-○	Website: MidJourney
+**Experiment date:** 02-12-2026  
+**Selected scenario:** Cyberpunk City Street at Night
 
-# Instructions:
-1.	Examine the Given Video: Study the Video to understand its key features—objects, colors, lighting, composition, and any stylistic choices.
-2.	Write the Basic Prompt: Start with a simple description of the primary elements in the Video (e.g., "A sunset over a mountain range").
-3.	Refine and Add Details: Improve the prompt by incorporating specifics like colors, shapes, textures, and style (e.g., "A sunset over purple mountains, with a golden sky and a calm river flowing through the valley").
-4.	Use the Selected Tool: Choose an Video generation model (e.g., DALL·E, Stable Diffusion, or MidJourney) and input the refined prompt.
-5.	Iterate and Adjust: If the initial result isn't quite right, adjust the prompt further based on the differences observed between the generated and original Video.
-6.	Save and Document: Save the generated Video and document your prompt alongside any observations on how the output compares to the original.
+## Aim
+To explore different prompting techniques for AI video generation and understand how simple, detailed, motion-focused, and structured prompts can affect video quality, coherence, movement, and visual style.
 
-# Deliverables:
-1.	The Original Video: Provided Video for reference.
-2.	The Final Generated Video: The Video created using your refined prompt.
-3.	Prompts Used: The text prompts created during the experiment.
-4.	Comparison Report: A report highlighting the differences and similarities between the original and generated Videos, along with any adjustments made to the prompt.
+## Learning objectives
+- Compare simple and detailed prompt structures.
+- Describe scene content as well as subject, environment, and camera movement.
+- Examine temporal consistency and visual style.
+- Improve a prompt through controlled iteration.
+- Evaluate generated clips using the same criteria.
 
-## Conclusion:
-By using detailed and well-crafted prompts, text-to-Video generation models can be effective in reproducing an Video closely. The quality of the generated Video depends on how accurately the prompt describes the Video's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate Videos that closely match real-world visuals, which is useful for creative and practical applications.
+## Tools and references
+Use one text-to-video or image-to-video model available to you, such as OpenAI Sora or Runway. Record the exact model and version actually used.
 
-## SELECTED SCENARIO : City Street at Night
-Basic prompt:
+**Important correction:** DALL·E is an image-generation model, not a text-to-video model. Stable Diffusion is primarily an image-generation model; video generation requires a compatible video workflow or extension.
 
-A hyper-detailed cinematic shot of a futuristic city street at night. Slick, rain-slicked asphalt reflecting vibrant pink and cyan neon signs. Dense architecture with glowing holographic advertisements, crowded sidewalks, and hovering vehicles in the background. Moody atmosphere, high contrast, 8k resolution.
+- [OpenAI – Sora prompting guide](https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide)
+- [Runway – Text-to-video prompting guide](https://help.runwayml.com/hc/en-us/articles/42460036199443-Text-to-Video-Prompting-Guide)
+- [Runway – Image-to-video prompting guide](https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide)
 
-Refined prompt:
+## Selected scenario: City street at night
+A futuristic city street after rainfall, with wet reflective roads, neon shop signs, tall buildings, pedestrians, and moving vehicles.
 
-A masterfully detailed cinematic master shot of a cyberpunk city street at night, heavy rain. The foreground features slick, obsidian-like wet asphalt perfectly mirroring the chaotic neon glow of cyan, magenta, and electric violet signs. Looming skyscrapers with dense, brutalist architecture are layered with massive, flickering holographic advertisements of digital faces and high-tech branding. Crowded sidewalks are packed with pedestrians holding dark umbrellas, creating a sea of silhouettes against the bright shopfronts. In the mid-air channels between buildings, sleek, aerodynamic hovering vehicles leave long, glowing light trails. Moody, atmospheric fog blankets the upper skyline. Shot on an anamorphic 35mm lens, high contrast, cinematic film grain, ultra-realistic textures, 8k resolution.
+| Element | Intended visual description |
+|---|---|
+| Setting | Futuristic city street at night |
+| Weather | Recent rain; light rain may continue |
+| Colors | Cyan, magenta, violet, dark blue |
+| Road | Wet asphalt with neon reflections |
+| Buildings | Tall buildings with illuminated signs |
+| People | Pedestrians with umbrellas |
+| Vehicles | Traffic moving through the street |
+| Lighting | Neon signs, reflections, atmospheric haze |
+| Style | Cinematic cyberpunk science fiction |
 
-The Original Video:
+These are prompt-design targets. Use the original reference video to record what is actually visible.
 
-https://github.com/user-attachments/assets/a87b9cab-0345-4d29-a77b-3ab7973172bf
+## Prompt experiments
+Keep the scenario and generation settings the same for each trial. Change the prompt structure so the comparison is meaningful.
 
-The Final Generated Video:
+### 1. Simple prompt
+**Technique:** Short, general description.
 
-https://github.com/user-attachments/assets/c03f7b75-14c7-4ac3-9ddb-b88575fbd681
+```text
+A futuristic city street at night after rain, with neon lights and people walking.
+```
 
-Comparison:
+**Tests:** How the model interprets a scene when it has substantial creative freedom.
 
----
+### 2. Detailed descriptive prompt
+**Technique:** Add objects, colors, lighting, textures, environment, and style.
 
-## Prompt Comparison Report
+```text
+A cinematic cyberpunk city street at night after heavy rain. Tall buildings with glowing cyan, magenta, and violet signs line both sides of the road. The wet black asphalt reflects the neon lights. Pedestrians walk along crowded sidewalks under umbrellas while cars pass through the street. Atmospheric mist softens the distant buildings. High-contrast cinematic lighting, realistic textures, and a dark science-fiction mood.
+```
 
-### 1. Similarities (The Core DNA)
+**Tests:** Whether more visual detail improves scene specificity, color control, and style consistency.
 
-Both prompts share the same fundamental creative vision, ensuring that the identity of the scene remains intact:
+### 3. Motion-focused prompt
+**Technique:** Describe what moves, how it moves, and how the camera behaves.
 
-* **Core Setting:** A futuristic/cyberpunk city street at night during or after rainfall.
-* **Color Palette:** A heavy reliance on high-contrast neon lighting, specifically focusing on cyan, pink/magenta, and purple tones.
-* **Key Elements:** Both require a crowded street level (pedestrians) and a busy sky level (flying/hovering vehicles and holographic ads).
-* **Atmosphere:** A moody, high-contrast, cinematic aesthetic aiming for top-tier visual fidelity (8k resolution).
+```text
+A continuous cinematic street-level tracking shot moves slowly forward along a rain-wet cyberpunk city street at night. Pedestrians walk naturally under umbrellas, cars drive past from left to right, and rainwater ripples in shallow road puddles. Neon signs flicker gently and their cyan, magenta, and violet reflections shimmer across the wet asphalt. Keep the camera movement smooth and the scene continuous.
+```
 
-### 2. Key Differences & Enhancements
+**Tests:** Whether explicit subject, environmental, and camera motion produce more coherent movement.
 
-The refined prompt introduces specific descriptors designed to give an AI video generator clearer rules on how textures, light, and camera mechanics should behave over time.
+### 4. Structured cinematic prompt
+**Technique:** Organize instructions into camera, subject action, environment, lighting, and style.
 
-| Feature / Element | Basic Prompt | Refined Prompt (Adjustments Made) | Visual Impact on Video |
-| --- | --- | --- | --- |
-| **Camera & Lens Optics** | "Cinematic shot" | "Cinematic master shot, shot on an anamorphic 35mm lens, cinematic film grain" | **Cinematic Realism:** Forces a wide, movie-like aspect ratio with organic distortion at the edges. Film grain removes the sterile, "perfect" digital look of standard AI. |
-| **Ground Texture & Reflections** | "Slick, rain-slicked asphalt reflecting..." | "Slick, obsidian-like wet asphalt perfectly mirroring the chaotic neon glow..." | **Depth & Realism:** "Obsidian-like" forces a darker, highly reflective base, making the neon reflections pop with sharper contrast rather than looking like a blurry smudge. |
-| **Architectural Style** | "Dense architecture" | "Looming skyscrapers with dense, brutalist architecture..." | **World-Building:** Gives the AI a specific architectural style (brutalist), yielding sharp, imposing, concrete-and-steel structures that fit the gritty cyberpunk genre. |
-| **Hologram Details** | "Glowing holographic advertisements" | "Massive, flickering holographic advertisements of digital faces and high-tech branding" | **Dynamic Motion:** "Flickering" instructs the video engine to generate light fluctuations, adding passive movement to the background ads. Specifying "digital faces" prevents generic shapes. |
-| **Crowd Dynamics** | "Crowded sidewalks" | "Crowded sidewalks packed with pedestrians holding dark umbrellas, creating a sea of silhouettes..." | **Composition & Lighting:** The umbrellas create a unified texture on the street level, while "silhouettes" ensures the crowd is backlit dramatically by the storefronts. |
-| **Vehicle Motion** | "Hovering vehicles in the background" | "Sleek, aerodynamic hovering vehicles leave long, glowing light trails" | **VFX & Speed:** "Light trails" introduces a classic sci-fi long-exposure effect, adding a sense of speed and high-tech energy to the background traffic. |
-| **Environment/Sky** | "Moody atmosphere" | "Heavy rain... moody, atmospheric fog blankets the upper skyline" | **Z-Axis Depth:** Fog separates the foreground street action from the background skyscrapers, giving the video a massive sense of physical scale. |
+```text
+CAMERA: One continuous, slow forward tracking shot at street level; wide cinematic framing.
 
----
+SUBJECT ACTION: Pedestrians walk along the sidewalks holding umbrellas. Cars move steadily through the road without sudden changes in direction.
 
-### Summary of Prompt Adjustments
+ENVIRONMENT: A dense futuristic city street at night, with tall buildings, shopfronts, and illuminated holographic advertisements. Rain falls lightly and puddles cover the asphalt.
 
-The adjustments made during refinement transition the prompt from **passive descriptions** ("crowded sidewalks") to **active visual directives** ("pedestrians holding dark umbrellas, creating a sea of silhouettes"). By replacing generic adjectives with technical camera terminology and specific material properties, the resulting video will feature much more sophisticated lighting, superior depth of field, and more intentional asset placement.
+LIGHTING AND COLOR: Cyan, magenta, and violet neon signs create reflections on the wet road. Dark blue shadows and soft atmospheric haze add depth.
+
+STYLE AND CONTINUITY: Realistic cyberpunk science-fiction film aesthetic. Maintain consistent building shapes, road layout, lighting, and pedestrian appearance throughout the shot. Smooth natural motion; no abrupt scene changes.
+```
+
+**Tests:** Whether an organized prompt makes the result easier to control and evaluate.
+
+## Prompting techniques at a glance
+
+| Technique | What changes | Main evaluation focus |
+|---|---|---|
+| Simple | Main subject and setting only | Scene interpretation |
+| Detailed | Colors, objects, lighting, textures, style | Visual specificity |
+| Motion-focused | Subject, environment, and camera movement | Motion coherence |
+| Structured | Camera, action, setting, lighting, continuity | Control and consistency |
+| Iterative | One targeted change after reviewing an output | Improvement between trials |
+
+## Procedure
+1. Choose one video-generation model and one mode: text-to-video or image-to-video. Do not mix modes in the same comparison.
+2. Keep duration, aspect ratio, resolution, and seed consistent where possible.
+3. Generate and save a video for each of the four prompts.
+4. Watch every clip from beginning to end.
+5. Check whether people, vehicles, rain, lighting, and background remain coherent.
+6. Identify one weakness and change only the relevant prompt instruction for the next iteration.
+7. Record the model, version, settings, output links, and actual observations in [VIDEO-EVALUATION.md](VIDEO-EVALUATION.md).
+
+## Existing video evidence
+These links were already present in the repository and are retained:
+
+- [Original reference video](https://github.com/user-attachments/assets/a87b9cab-0345-4d29-a77b-3ab7973172bf)
+- [Existing final generated video](https://github.com/user-attachments/assets/c03f7b75-14c7-4ac3-9ddb-b88575fbd681)
+
+**Evidence status:** The repository currently links one original video and one generated video. It does not yet document separate outputs for all four prompt experiments. The prompts above are proposed experiment inputs, not proof that four videos have been generated. Confirm the generator and settings used for the existing generated clip.
+
+## Comparison criteria
+Use the same criteria for every clip. Do not assign scores until you have watched the actual outputs.
+
+| Criterion | What to inspect |
+|---|---|
+| Visual quality | Sharpness, detail, lighting, textures, visible artifacts |
+| Prompt relevance | Whether requested objects and setting appear |
+| Motion coherence | Whether people, vehicles, rain, and camera move naturally |
+| Temporal consistency | Whether objects and scene details remain stable across frames |
+| Style consistency | Whether the cyberpunk look and palette remain consistent |
+| Overall result | How closely the clip matches the intended scene |
+
+## Conclusion
+Simple prompts give a video model more creative freedom, while detailed prompts provide more visual direction. Motion-focused prompts describe subject, environmental, and camera movement. Structured prompts organize those instructions for easier refinement. The best prompt is not necessarily the longest; clear, achievable instructions and controlled iteration matter. Base the final conclusion on the videos actually generated and the observations recorded.
+
+## Submission checklist
+- [x] Aim and learning objectives
+- [x] One consistent scenario
+- [x] Simple, detailed, motion-focused, and structured prompts
+- [x] Original and existing generated video links retained
+- [x] Comparison criteria
+- [ ] Generate and save an output for each prompt technique
+- [ ] Record exact model/version and settings
+- [ ] Complete evaluation with real observations
+- [ ] Write final findings based on the actual outputs
