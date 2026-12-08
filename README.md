@@ -1,138 +1,106 @@
-# Ex.No.9 – Exploration of Prompting Techniques for AI Video Generation
+## Ex.No.9 Exploration of Prompting Techniques for Video Generation
 
-**Experiment date:** 02-12-2026  
-**Selected scenario:** Cyberpunk City Street at Night
+# Name : MOHETH R
+# Reg. No.: 212223060167
 
-## Aim
-To explore different prompting techniques for AI video generation and understand how simple, detailed, motion-focused, and structured prompts can affect video quality, coherence, movement, and visual style.
+# Aim:
+To demonstrate the ability of text-to-Video generation tools to reproduce an existing Video by crafting precise prompts. The goal is to identify key elements within the Video and use these details to generate an Video as close as possible to the original.
+## Procedure:
+1.	Analyze the Generated Video:
+○	Examine the Video carefully, noting key elements such as:
+>	Objects/Subjects (e.g., people, animals, objects)
+>	Colors (e.g., dominant hues, contrasts)
+>	Textures (e.g., smooth, rough, glossy)
+>	Lighting (e.g., bright, dim, shadows)
+>	Background (e.g., outdoor, indoor, simple, detailed)
+>	Composition (e.g., focal points, perspective)
+>	Style (e.g., realistic, artistic, cartoonish)
+2.	Create the Basic Prompt:
+○	Write an initial, simple description of the Video. For example, if the Video shows a landscape, the prompt could be "A serene landscape with mountains and a river."
+3.	Refine the Prompt with More Detail:
+○	Add specific details such as colors, mood, and time of day. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, and a few trees along the shore."
+4.	Identify Style and Artistic Influences:
+○	If the Video has a particular style (e.g., impressionist painting, realistic photography, minimalistic), include that in the prompt. For example: "A serene landscape in the style of a watercolor painting with soft, blended colors."
+5.	Adjust and Fine-tune:
+○	Refine the prompt further by adding specific instructions about elements like textures, weather conditions, or any other distinctive features in the Video. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, a few trees along the shore, and soft, pastel tones in the clouds."
+6.	Generate the Video:
+○	Use the crafted prompt to generate the Video in a text-to-Video model (e.g., DALL·E, Stable Diffusion, MidJourney).
+7.	Compare the Generated Video with the Original:
+○	Assess how closely the generated Video matches the original in terms of colors, composition, subject, and style. Note the differences and refine the prompt if necessary.
+Tools/LLMs for Video Generation:
+●	DALL·E (by OpenAI): A text-to-Video generation tool capable of creating detailed Videos from textual prompts.
+○	Website: DALL·E
+●	Stable Diffusion: An open-source model for generating Videos from text prompts, known for its flexibility and customizable outputs.
+○	Website: Stable Diffusion
+●	MidJourney: A popular AI tool for generating visually striking and creative Videos based on text descriptions.
+○	Website: MidJourney
 
-## Learning objectives
-- Compare simple and detailed prompt structures.
-- Describe scene content as well as subject, environment, and camera movement.
-- Examine temporal consistency and visual style.
-- Improve a prompt through controlled iteration.
+# Instructions:
+1.	Examine the Given Video: Study the Video to understand its key features—objects, colors, lighting, composition, and any stylistic choices.
+2.	Write the Basic Prompt: Start with a simple description of the primary elements in the Video (e.g., "A sunset over a mountain range").
+3.	Refine and Add Details: Improve the prompt by incorporating specifics like colors, shapes, textures, and style (e.g., "A sunset over purple mountains, with a golden sky and a calm river flowing through the valley").
+4.	Use the Selected Tool: Choose an Video generation model (e.g., DALL·E, Stable Diffusion, or MidJourney) and input the refined prompt.
+5.	Iterate and Adjust: If the initial result isn't quite right, adjust the prompt further based on the differences observed between the generated and original Video.
+6.	Save and Document: Save the generated Video and document your prompt alongside any observations on how the output compares to the original.
 
-## Tools and references
-Use one text-to-video or image-to-video model available to you, such as OpenAI Sora or Runway. Record the exact model and version actually used.
+OUTPUT:
 
-**Important correction:** DALL·E is an image-generation model, not a text-to-video model. Stable Diffusion is primarily an image-generation model; video generation requires a compatible video workflow or extension.
+BASIC PROMPT: “Create a cinematic space scene where an astronaut is repairing the outside of a futuristic space station in outer space. The astronaut is floating in zero gravity while using repair tools. Earth is visible in the background with stars and sunlight reflecting on the astronaut’s suit and the station. Realistic visuals, cinematic lighting, detailed space environment, smooth camera movement.”
 
-- [OpenAI – Sora prompting guide](https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide)
-- [Runway – Text-to-video prompting guide](https://help.runwayml.com/hc/en-us/articles/42460036199443-Text-to-Video-Prompting-Guide)
-- [Runway – Image-to-video prompting guide](https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide)
 
-## Selected scenario: City street at night
-A futuristic city street after rainfall, with wet reflective roads, neon shop signs, tall buildings, pedestrians, and moving vehicles.
 
-| Element | Intended visual description |
-|---|---|
-| Setting | Futuristic city street at night |
-| Weather | Recent rain; light rain may continue |
-| Colors | Cyan, magenta, violet, dark blue |
-| Road | Wet asphalt with neon reflections |
-| Buildings | Tall buildings with illuminated signs |
-| People | Pedestrians with umbrellas |
-| Vehicles | Traffic moving through the street |
-| Lighting | Neon signs, reflections, atmospheric haze |
-| Style | Cinematic cyberpunk science fiction |
 
-## Prompt experiments
+https://github.com/user-attachments/assets/36eb6db6-5913-431b-ba08-61b52ee2fd70
 
-### 1. Simple prompt
-**Technique:** Short, general description.
 
-```text
-A futuristic city street at night after rain, with neon lights and people walking.
-```
 
-**Tests:** How the model interprets a scene when it has substantial creative freedom.
 
-### 2. Detailed descriptive prompt
-**Technique:** Add objects, colors, lighting, textures, environment, and style.
+REFINED PROMPT:
+“Create an ultra-realistic cinematic space sequence of a lone astronaut performing a dangerous repair mission outside a massive orbital space station above Earth. The astronaut is slowly floating in true zero gravity, securely tethered to the station while using advanced repair tools to fix a damaged solar panel and exposed wiring on the outer hull. Every movement follows realistic space physics with subtle drifting, inertia, and suit movement.
 
-```text
-A cinematic cyberpunk city street at night after heavy rain. Tall buildings with glowing cyan, magenta, and violet signs line both sides of the road. The wet black asphalt reflects the neon lights. Pedestrians walk along crowded sidewalks under umbrellas while cars pass through the street. Atmospheric mist softens the distant buildings. High-contrast cinematic lighting, realistic textures, and a dark science-fiction mood.
-```
+The space station should look highly detailed and industrial, inspired by real NASA and ISS engineering, with metallic textures, antennas, blinking warning lights, pipes, vents, mechanical arms, and small floating debris drifting nearby. Tiny sparks occasionally burst from damaged components during the repair process.
 
-**Tests:** Whether more visual detail improves scene specificity, color control, and style consistency.
+The astronaut’s spacesuit must be photorealistic with visible fabric texture, scratches, dust, mission patches, oxygen tubes, reflections on the helmet visor, and breathing condensation inside the glass. The visor reflects Earth, sunlight, and parts of the station. Small movements of the gloves and tools should feel natural and physically accurate.
 
-### 3. Motion-focused prompt
-**Technique:** Describe what moves, how it moves, and how the camera behaves.
+In the background, Earth slowly rotates with visible oceans, clouds, atmosphere glow, city lights on the dark side, and sunlight creating a dramatic blue rim around the planet. Deep space is filled with realistic stars, satellites, and distant cosmic haze.
 
-```text
-A continuous cinematic street-level tracking shot moves slowly forward along a rain-wet cyberpunk city street at night. Pedestrians walk naturally under umbrellas, cars drive past from left to right, and rainwater ripples in shallow road puddles. Neon signs flicker gently and their cyan, magenta, and violet reflections shimmer across the wet asphalt. Keep the camera movement smooth and the scene continuous.
-```
+Lighting should be cinematic and physically accurate, with harsh sunlight casting strong shadows across the station structure, creating high contrast and realistic reflections on metal surfaces. Add subtle lens flares, camera exposure shifts, and cinematic depth of field.
 
-**Tests:** Whether explicit subject, environmental, and camera motion produce more coherent movement.
+Use slow cinematic camera movements: begin with a wide establishing shot of the space station orbiting Earth, then transition into close-up tracking shots of the astronaut repairing the station, including over-the-shoulder angles, helmet reflections, and rotating drone-like camera movements around the astronaut.
 
-### 4. Structured cinematic prompt
-**Technique:** Organize instructions into camera, subject action, environment, lighting, and style.
+The overall tone should feel tense, immersive, and awe-inspiring, like a scene from Interstellar, Gravity, or The Martian. Hyper-detailed, Hollywood-level VFX, IMAX cinematic style, ultra-realistic textures, volumetric lighting, physically accurate rendering, realistic space ambience, 4K HDR quality, high motion consistency, realistic zero-gravity physics, cinematic pacing.”
 
-```text
-CAMERA: One continuous, slow forward tracking shot at street level; wide cinematic framing.
 
-SUBJECT ACTION: Pedestrians walk along the sidewalks holding umbrellas. Cars move steadily through the road without sudden changes in direction.
 
-ENVIRONMENT: A dense futuristic city street at night, with tall buildings, shopfronts, and illuminated holographic advertisements. Rain falls lightly and puddles cover the asphalt.
 
-LIGHTING AND COLOR: Cyan, magenta, and violet neon signs create reflections on the wet road. Dark blue shadows and soft atmospheric haze add depth.
 
-STYLE AND CONTINUITY: Realistic cyberpunk science-fiction film aesthetic. Maintain consistent building shapes, road layout, lighting, and pedestrian appearance throughout the shot. Smooth natural motion; no abrupt scene changes.
-```
+https://github.com/user-attachments/assets/98a50fdf-ec50-49f6-845e-7035b7d4cf6f
 
-**Tests:** Whether an organized prompt makes the result easier to control and evaluate.
 
-## Prompting techniques at a glance
 
-| Technique | What changes | Main evaluation focus |
-|---|---|---|
-| Simple | Main subject and setting only | Scene interpretation |
-| Detailed | Colors, objects, lighting, textures, style | Visual specificity |
-| Motion-focused | Subject, environment, and camera movement | Motion coherence |
-| Structured | Camera, action, setting, lighting, continuity | Control and consistency |
-| Iterative | One targeted change after reviewing an output | Improvement between trials |
 
-## External reference footage
-The following is an externally sourced cyberpunk-style video reference. It is **not** a video generated by the four prompts in this experiment and must not be submitted as four separate prompt outputs.
 
-- [Neon city street at night reflecting in wet pavement – Vecteezy](https://www.vecteezy.com/video/74599159-neon-city-street-at-night-reflecting-in-wet-pavement-after-rain-with-glowing-signs-and-streetlights-creating-a-cyberpunk-atmosphere) — listed as AI-generated; free download with attribution required. Check the current license and attribution instructions on the source page before reuse.
 
-Other reference material already present in the repository:
-- [Original reference video](https://github.com/user-attachments/assets/a87b9cab-0345-4d29-a77b-3ab7973172bf)
-- [Previously linked generated video](https://github.com/user-attachments/assets/c03f7b75-14c7-4ac3-9ddb-b88575fbd681)
 
-The existing generated-video link has not been verified as the output of any particular prompt trial.
 
-## Procedure
-1. Choose one video-generation model and one mode: text-to-video or image-to-video. Do not mix modes in the same comparison.
-2. Keep duration, aspect ratio, resolution, and seed consistent where possible.
-3. Generate and save a separate video for each of the four prompts.
-4. Watch every clip from beginning to end.
-5. Check whether people, vehicles, rain, lighting, and background remain coherent.
-6. Identify one weakness and change only the relevant prompt instruction for the next iteration.
-7. Record actual observations and output links in the project report or lab record.
+| Feature        | Original Story Idea                         | Generated Scene                                              |
+| -------------- | ------------------------------------------- | ------------------------------------------------------------ |
+| Main Character | Lone astronaut repairing a space station    | Astronaut floating in zero gravity using repair tools        |
+| Setting        | Outer space near Earth orbit                | Massive futuristic space station with realistic details      |
+| Emotion        | Tension, isolation, and determination       | Immersive cinematic sci-fi atmosphere                        |
+| Lighting       | Harsh sunlight and deep space shadows       | Dramatic cinematic lighting with reflections and lens flares |
+| Action         | Repairing damaged panels and exposed wiring | Realistic zero-gravity maintenance sequence                  |
+| Background     | Earth visible from orbit                    | Rotating Earth with clouds, oceans, and atmosphere glow      |
+| Camera Style   | Slow cinematic movement                     | IMAX-style tracking shots and close-up visor reflections     |
+| Ending         | Successful repair mission in space          | Awe-inspiring cinematic ending with realistic space visuals  |
 
-## Comparison criteria
-Use the same criteria for every clip. Do not assign scores until you have watched the actual outputs.
 
-| Criterion | What to inspect |
-|---|---|
-| Visual quality | Sharpness, detail, lighting, textures, visible artifacts |
-| Prompt relevance | Whether requested objects and setting appear |
-| Motion coherence | Whether people, vehicles, rain, and camera move naturally |
-| Temporal consistency | Whether objects and scene details remain stable across frames |
-| Style consistency | Whether the cyberpunk look and palette remain consistent |
-| Overall result | How closely the clip matches the intended scene |
 
-## Conclusion
-Simple prompts give a video model more creative freedom, while detailed prompts provide more visual direction. Motion-focused prompts describe subject, environmental, and camera movement. Structured prompts organize those instructions for easier refinement. The best prompt is not necessarily the longest; clear, achievable instructions and controlled iteration matter. Base the final conclusion on the videos actually generated and the observations recorded.
+# Deliverables:
+1.	The Original Video: Provided Video for reference.
+2.	The Final Generated Video: The Video created using your refined prompt.
+3.	Prompts Used: The text prompts created during the experiment.
+4.	Comparison Report: A report highlighting the differences and similarities between the original and generated Videos, along with any adjustments made to the prompt.
 
-## Submission checklist
-- [x] Aim and learning objectives
-- [x] One consistent scenario
-- [x] Simple, detailed, motion-focused, and structured prompts
-- [x] External reference footage clearly labelled as reference
-- [ ] Generate and save an output for each prompt technique
-- [ ] Record exact model/version and settings
-- [ ] Complete evaluation with real observations
-- [ ] Write final findings based on the actual outputs
+## Conclusion:
+By using detailed and well-crafted prompts, text-to-Video generation models can be effective in reproducing an Video closely. The quality of the generated Video depends on how accurately the prompt describes the Video's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate Videos that closely match real-world visuals, which is useful for creative and practical applications.
